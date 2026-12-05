@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.2.1
+
+### Dependencies
+
+#### cli-wizard
+
+- Updated ruff from `~=0.16.2` to `>=0.16.2,<0.18.0`, allowing ruff 0.17.x.
+
+#### Generated code
+
+- Updated ruff from `~=0.16.2` to `>=0.16.2,<0.18.0`, allowing ruff 0.17.x.
+
 ## 3.2.0
 
 ### New Features
